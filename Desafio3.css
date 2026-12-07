@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    margin: 32px 0 163px 42px;
+}
+
+.Cearense {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: rgba(23, 35, 61, 1);
+    margin-right: 32px;
+}
+
+.butão {
+    width: 124px;
+    height: 51px;
+    background-color:#6fbf44;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: rgba(255, 255, 255, 1);
+    border: none;
+    border-radius: 6px;
+}
+
+    main {
+        display: inline-block;
+        margin-left: 85px;
+    }
+    
+    section
+
+img {
+    width: 500px;
+    margin-left: 121px;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    color: rgba(22, 26, 73, 1);
+    width: 582px;
+
+}
+
+p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    color: rgba(75, 80, 90, 1);
+    width: 493px;
+    margin-top: 47px;
+    margin-bottom: 55px;
+}
+
+.bota {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    color: rgba(111, 191, 68, 1);
+    border: none;
+    width: 112px;
+    height: 27px;
+    background: transparent;
+    cursor: pointer;
+
+}
+
+@media screen and (max-width: 600px) {
+
+    header {
+        display: flex;
+        justify-content: flex-end;
+        margin: 15px 20px;
+    }
+
+    header a {
+        display: none;
+    }
+
+    .botao {
+        width: 90px;
+        height: 35px;
+        font-size: 12px;
+    }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 25px 20px;
+        margin: 0;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin: 0;
+        width: 100%;
+        order: 1;
+    }
+
+    h1 {
+        font-size: 36px;
+        line-height: 1.1;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.5;
+        width: 100%;
+        max-width: 300px;
+        margin: 15px 0;
+    }
+
+    .bota {
+        margin-top: 0;
+    }
+
+    section img {
+        width: 100%;
+        max-width: 250px;
+        margin: 30px 0 0;
+        order: 2;
+    }
+}
